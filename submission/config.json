@@ -1,0 +1,31 @@
+{
+  "student_id": "2A202603461",
+  "session_tag": "351b05ab",
+  "seed": 1220791688,
+  "seed_offset": 0,
+  "init_hash": "93c51cb1663eb123",
+  "val_acc": 91.5,
+  "config": {
+    "hidden": [
+      128
+    ],
+    "activation": "relu",
+    "optimizer": "sgd",
+    "lr": 0.01,
+    "momentum": 0.9,
+    "nesterov": false,
+    "weight_decay": 0.0,
+    "batch_size": 128,
+    "epochs": 10,
+    "dropout": 0.2,
+    "normalize": true,
+    "scheduler": null,
+    "input_noise": 0.0,
+    "label_smoothing": 0.0
+  },
+  "in_dim": 1812,
+  "n_classes": 43,
+  "torch": "2.6.0+cpu",
+  "labkit": "1.1.0",
+  "tag": "final"
+}
